@@ -1,0 +1,12 @@
+services:
+  a9-website:
+    build: .
+    container_name: a9-security-website
+    ports:
+      - "8081:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

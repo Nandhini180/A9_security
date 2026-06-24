@@ -319,7 +319,7 @@ p {
     radial-gradient(68% 64% at 92% 46%, rgba(157, 20, 255, 0.5), transparent 58%),
     radial-gradient(62% 54% at 10% 95%, rgba(200, 88, 198, 0.32), transparent 58%),
     linear-gradient(112deg, rgba(0, 0, 0, 0.86) 0%, rgba(18, 9, 23, 0.77) 46%, rgba(157, 20, 255, 0.2) 100%),
-    url("images/gallery-4.jpeg") center/cover no-repeat fixed;
+    url("images/hero-background-2026.png") center/cover no-repeat fixed;
   transform: scale(1.04);
 }
 
